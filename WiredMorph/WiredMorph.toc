@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: |cff9a7cffWIRED|r Morph
+## Notes: Click-to-morph window for dmorph. /wm
+## Author: WIRED
+## SavedVariablesPerCharacter: WiredMorphDB
+WiredMorph.lua
